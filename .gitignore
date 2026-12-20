@@ -1,0 +1,27 @@
+# Only the website and its helper files go to GitHub (the repository is public).
+# Everything else in this folder stays on the computer it's on: originals,
+# raw phone videos, screen recordings, old versions.
+
+# Ignore everything at the top level...
+/*
+
+# ...except these.
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CLAUDE.md
+!/netlify.toml
+!/v2/
+!/tools/
+!/.claude/
+/.claude/*
+!/.claude/serve.ps1
+!/.claude/launch.json
+
+# Inside the website folder, keep local-only files out.
+/v2/_phone-preview.html
+/v2/10k-websites/
+
+# Windows clutter
+Thumbs.db
+desktop.ini

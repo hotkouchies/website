@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hot Kouchies | Fresh. Hot. Stuffed. | Portland, Oregon</title>
+  <meta name="description" content="Hot Kouchies: stuffed kolaches made from scratch in Portland, Oregon.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/brand/icon-180.png">
+  <meta name="theme-color" content="#2A1810">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,700..900,100&family=Oswald:wght@500;600&family=Caveat:wght@500;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Small line icons, reused with <svg><use href="#name"/></svg> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Zm0 0 9-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="flame" viewBox="0 0 24 24"><path d="M12 22c4 0 7-3 7-7 0-5-5-7-5-12-3 2-4 5-4 7-1-1-2-2-2-4-2 2-3 5-3 9 0 4 3 7 7 7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="peace" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M12 12l-6.4 6.4M12 12l6.4 6.4"/></g></symbol>
+    <symbol id="rainbow" viewBox="0 0 32 20"><g fill="none" stroke-width="3" stroke-linecap="round"><path d="M3 18a13 13 0 0 1 26 0" stroke="#E26A2C"/><path d="M8 18a8 8 0 0 1 16 0" stroke="#E9A93A"/><path d="M13 18a3 3 0 0 1 6 0" stroke="#F4B6B0"/></g></symbol>
+    <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></symbol>
+    <symbol id="tiktok" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.5 3 2.5 5 5.5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="fb" viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-3.5H14V7.5c0-1 .4-1.8 1.9-1.8H18V2.6A25 25 0 0 0 15.3 2.5C12.6 2.5 10.6 4.1 10.6 7v2.5H7.5V13h3.1v8Z" fill="currentColor"/></symbol>
+    <symbol id="yt" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="m10 9 5 3-5 3Z" fill="#2F4A2A"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-anim">
+          <img class="logo-base" src="assets/brand/logo-base.png" alt="Hot Kouchies — Fresh. Hot. Stuffed." width="360" height="360">
+          <img class="logo-peach" src="assets/brand/logo-peach.png" alt="" aria-hidden="true">
+          <img class="logo-spark logo-spark-l" src="assets/brand/logo-spark-l.png" alt="" aria-hidden="true">
+          <img class="logo-spark logo-spark-r" src="assets/brand/logo-spark-r.png" alt="" aria-hidden="true">
+        </span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#catering">Catering</a></li>
+          <li><a href="#merch">Merch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero: looping real product video, with a still from it as the poster/fallback -->
+    <section class="hero">
+      <div class="hero-media">
+        <img class="hero-poster" src="assets/photos/hero-poster-real.jpg" alt="" width="720" height="1280">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/photos/hero-poster-real.jpg" aria-hidden="true">
+          <source src="assets/video/hero-real.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="script-note hero-note">Nice buns.<br>Better fillings. <svg class="i"><use href="#heart"/></svg></p>
+      <div class="container hero-content">
+        <h1 class="hero-logo">
+          <img src="assets/brand/peach-badge.png" alt="Hot Kouchies — Fresh. Hot. Stuffed." width="800" height="800">
+        </h1>
+        <p class="naughty">A little naughty.<br>A lot delicious.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn"><span class="kicon" aria-hidden="true"><img class="kicon-base" src="assets/brand/icon-anim.png" alt=""><img class="kicon-peach" src="assets/brand/icon-anim-peach.png" alt=""></span> View the Menu</a>
+          <a href="#catering" class="btn btn-ghost">Order for a Crowd</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values strip -->
+    <section class="values" aria-label="What we're about">
+      <ul class="container values-list">
+        <li><svg class="v-icon c-pink"><use href="#heart"/></svg>Locally Inspired</li>
+        <li><svg class="v-icon c-leaf"><use href="#leaf"/></svg>Made from Scratch</li>
+        <li><svg class="v-icon c-orange"><use href="#flame"/></svg>Always Hot</li>
+        <li><svg class="v-icon c-peach"><use href="#peace"/></svg>Good Vibes</li>
+        <li><svg class="v-icon wide"><use href="#rainbow"/></svg>Everybody Loves a Warm Kouchie.</li>
+      </ul>
+    </section>
+
+    <!-- Menu: built automatically from js/menu.js -->
+    <section id="menu" class="menu">
+      <div class="container">
+        <div class="menu-head">
+          <h2 class="pick"><span class="c1">Pick</span> <span class="c2">Your</span> <span class="c3">Kouchie</span></h2>
+          <div class="judge">
+            <p class="judge-q">Sweet? Savory?</p>
+            <p class="judge-a">We don’t judge what you put in your Kouchie. ♥</p>
+          </div>
+        </div>
+
+        <div class="menu-filters" id="menuFilters" role="group" aria-label="Filter the menu"></div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- Catering -->
+    <section id="catering" class="catering">
+      <div class="container catering-grid">
+        <div class="catering-media" role="img" aria-label="A Hot Kouchies box opening to show a full batch of fresh seeded kolaches">
+          <img src="assets/photos/catering-poster.jpg" alt="" loading="lazy" width="478" height="850">
+          <video class="catering-video" muted loop playsinline preload="none" aria-hidden="true">
+            <source src="assets/video/catering-box.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="catering-card">
+          <h2>Feeding a crowd?</h2>
+          <p>Office breakfasts, game days, birthdays. Boxes of 12: all one kind, or split 6 and 6. 24 hours' notice for 3+ boxes, please.</p>
+          <!-- Netlify receives this form and emails it. The recipient is set in Netlify, not here. -->
+          <form class="order-form" id="orderForm" name="kouchie-order" method="POST" data-netlify="true" netlify-honeypot="website">
+            <input type="hidden" name="form-name" value="kouchie-order">
+            <input type="hidden" name="subject" data-remove-prefix value="New Kouchie order">
+            <p hidden><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+            <div class="form-row">
+              <label>Name <input type="text" name="name" required placeholder="Your name" autocomplete="name"></label>
+              <label>Email <input type="email" name="email" required placeholder="you@example.com" autocomplete="email"></label>
+            </div>
+            <!-- Box choices: built automatically from js/menu.js -->
+            <div class="box-lines" id="boxLines"></div>
+            <button type="button" class="add-box" id="addBox">+ Add a different box</button>
+            <div class="form-row order-foot">
+              <label>Pickup date <input type="date" name="date" required></label>
+              <p class="order-total" id="orderTotal" aria-live="polite"></p>
+            </div>
+            <input type="hidden" name="order">
+            <input type="hidden" name="total">
+            <button type="submit" class="btn"><span class="kicon" aria-hidden="true"><img class="kicon-base" src="assets/brand/icon-anim.png" alt=""><img class="kicon-peach" src="assets/brand/icon-anim-peach.png" alt=""></span> Request Order</button>
+            <p class="form-msg" id="formMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Merch -->
+    <section id="merch" class="merch">
+      <div class="container">
+        <div class="merch-head">
+          <div>
+            <h2>Hot Kouchies Merch</h2>
+            <p class="merch-sub">Wear the joy. Spread the love.</p>
+          </div>
+          <p class="script-note big merch-note">Look good. Do good.<br>Eat Kouchies. <svg class="i"><use href="#heart"/></svg></p>
+        </div>
+        <!-- Merch items: built automatically from js/merch.js -->
+        <div class="merch-grid" id="merchGrid"></div>
+        <div class="merch-cta">
+          <a href="#" class="btn" id="shopMerch"><span class="kicon" aria-hidden="true"><img class="kicon-base" src="assets/brand/icon-anim.png" alt=""><img class="kicon-peach" src="assets/brand/icon-anim-peach.png" alt=""></span> Shop All Merch</a>
+          <p class="script-note big">More than a pastry. <svg class="i"><use href="#heart"/></svg></p>
+        </div>
+        <p class="merch-fine">Opens our Printify shop, which handles checkout, printing and shipping.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="trees" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#2F4A2A" d="M0 80V60l20-30 12 18 16-38 16 34 10-16 18 32 14-26 16 22 20-44 18 40 12-20 16 28 22-36 14 24 18-40 16 36 10-14 16 30 20-48 18 42 12-22 16 30 18-34 14 24 20-42 16 38 12-18 16 28 22-46 16 40 12-20 18 30 16-36 14 26 20-44 18 40 10-16 16 28 22-40 14 30 18-38 16 34 12-20 16 28 20-44 18 40 12-22 16 30 18-34 14 24 20-42 16 38 12-18 16 28 22-46 16 40 12-20 18 30 16-36 14 26 20-44 18 40 10-16 16 28 22-40 14 30 18-38 16 34 12-20 16 30 20-44 18 40 12-22 16 30 18-30 V80Z"/>
+    </svg>
+    <div class="footer-inner container">
+      <div class="footer-col">
+        <h3>Join our Kouchie Crew</h3>
+        <p>Recipes, pop-ups, new flavors, merch drops and more.</p>
+        <form class="signup" id="signupForm">
+          <input type="email" name="email" required placeholder="Your email address" aria-label="Your email address">
+          <button type="submit" class="btn btn-small">Sign me up</button>
+        </form>
+        <p class="form-msg" id="signupMsg" role="status"></p>
+      </div>
+      <div class="footer-col center">
+        <p class="script-note big">Portland Made<br>with Love <svg class="i"><use href="#heart"/></svg></p>
+        <svg class="mountain" viewBox="0 0 220 70" aria-hidden="true">
+          <path d="M0 70 70 30l20 8 30-34 30 30 14-6 56 42Z" fill="#6E8A5E"/>
+          <path d="m105 20 15-16 16 16-8-2-8 6-6-5Z" fill="#F5EAD7"/>
+        </svg>
+      </div>
+      <div class="footer-col">
+        <h3>Follow the Good Stuff</h3>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg><use href="#ig"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg><use href="#tiktok"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg><use href="#fb"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg><use href="#yt"/></svg></a>
+        </div>
+        <p class="motto">Eat good <b>•</b> Be kind <b>•</b> Stay naughty</p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Hot Kouchies · Portland, Oregon</p>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/merch.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Netlify settings for hotkouchies.com
+# The site is plain HTML/CSS/JS in v2/, published as-is (no build step).
+
+[build]
+  publish = "v2"
