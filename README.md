@@ -115,6 +115,17 @@ powershell -ExecutionPolicy Bypass -File tools/convert-video.ps1 -Source "VID_xx
 
 ---
 
+## Footer
+
+In `v2/index.html`, near the bottom:
+- **Social links:** Instagram (@hotkouchies) and TikTok (@hot.kouchies). Facebook and YouTube icons are commented out, ready to
+  switch on: uncomment the line and put in the real address.
+- **Say Hello** column shows hello@hotkouchies.com.
+- **Newsletter signup** is commented out until there's a newsletter. It doesn't save anything yet: connect it to Netlify Forms
+  (like the order form) before bringing it back.
+
+---
+
 ## Brand files (`v2/assets/brand/`)
 
 All made from `photo-originals/peach-logo-hires.png` by `tools/make-peach-assets.ps1`.

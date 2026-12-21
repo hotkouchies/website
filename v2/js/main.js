@@ -316,12 +316,15 @@ document.querySelectorAll(".btn .kicon").forEach((icon) => {
 // Placeholder links (href="#") shouldn't jump to the top of the page
 document.querySelectorAll('a[href="#"]').forEach((a) => a.addEventListener("click", (e) => e.preventDefault()));
 
-// ---------- Newsletter signup (front-end only for now) ----------
+// ---------- Newsletter signup (hidden in index.html until there's a newsletter) ----------
+// Front-end only: it doesn't save anything. Connect it to Netlify Forms before bringing it back.
 const signup = document.getElementById("signupForm");
-signup.addEventListener("submit", (e) => {
-  e.preventDefault();
-  document.getElementById("signupMsg").textContent = "You're in the Kouchie Crew! ♥";
-  signup.reset();
-});
+if (signup) {
+  signup.addEventListener("submit", (e) => {
+    e.preventDefault();
+    document.getElementById("signupMsg").textContent = "You're in the Kouchie Crew! ♥";
+    signup.reset();
+  });
+}
 
 document.getElementById("year").textContent = new Date().getFullYear();
